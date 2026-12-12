@@ -24,7 +24,7 @@
     "node >= 0.10.0"
   ],
   "dependencies": {
-    "protobufjs": "2.0.5"
+    "protobufjs": "7.6.6"
   },
   "devDependencies": {
     "mocha": "1.19.0",
